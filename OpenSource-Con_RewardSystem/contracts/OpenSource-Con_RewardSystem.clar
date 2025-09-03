@@ -142,7 +142,6 @@
     (ok contribution-id)
   )
 )
-
 ;; Approve contribution and set reward (only project maintainer)
 (define-public (approve-contribution (contribution-id uint) (reward-amount uint) (rating uint))
   (let ((contribution (unwrap! (map-get? contributions { contribution-id: contribution-id }) ERR_CONTRIBUTION_NOT_FOUND))
