@@ -256,7 +256,6 @@
     )
   )
 )
-
 ;; Update user statistics
 (define-private (update-user-stats (user principal) (reward uint) (rating uint) (sequence uint))
   (let ((current-stats (default-to 
