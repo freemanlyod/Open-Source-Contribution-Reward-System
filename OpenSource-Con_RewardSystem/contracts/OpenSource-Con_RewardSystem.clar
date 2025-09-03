@@ -229,7 +229,6 @@
 )
 
 ;; Private Functions
-
 ;; Increment and return sequence counter
 (define-private (increment-sequence)
   (let ((current-seq (var-get sequence-counter)))
