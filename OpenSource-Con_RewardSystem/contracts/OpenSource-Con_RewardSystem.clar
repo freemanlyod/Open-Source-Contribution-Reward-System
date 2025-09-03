@@ -213,7 +213,6 @@
     (ok true)
   )
 )
-
 ;; Toggle project active status (only maintainer)
 (define-public (toggle-project-status (project-id uint))
   (let ((project (unwrap! (map-get? projects { project-id: project-id }) ERR_PROJECT_NOT_FOUND)))
