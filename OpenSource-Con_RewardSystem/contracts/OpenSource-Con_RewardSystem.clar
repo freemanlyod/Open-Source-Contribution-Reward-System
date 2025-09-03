@@ -236,7 +236,6 @@
     (+ current-seq u1)
   )
 )
-
 ;; Check if user is project maintainer
 (define-private (is-project-maintainer (project-id uint) (user principal))
   (default-to false 
