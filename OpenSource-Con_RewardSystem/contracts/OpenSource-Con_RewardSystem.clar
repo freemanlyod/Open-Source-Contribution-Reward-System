@@ -91,7 +91,6 @@
     (ok project-id)
   )
 )
-
 ;; Add funds to project reward pool
 (define-public (fund-project (project-id uint) (amount uint))
   (let ((project (unwrap! (map-get? projects { project-id: project-id }) ERR_PROJECT_NOT_FOUND)))
