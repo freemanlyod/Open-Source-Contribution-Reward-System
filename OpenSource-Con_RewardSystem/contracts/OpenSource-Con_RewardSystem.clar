@@ -108,7 +108,6 @@
     (ok true)
   )
 )
-
 ;; Submit a contribution
 (define-public (submit-contribution 
   (project-id uint) 
