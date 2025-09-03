@@ -199,7 +199,6 @@
     (ok true)
   )
 )
-
 ;; Add maintainer to project (only current maintainer)
 (define-public (add-project-maintainer (project-id uint) (new-maintainer principal))
   (let ((project (unwrap! (map-get? projects { project-id: project-id }) ERR_PROJECT_NOT_FOUND)))
