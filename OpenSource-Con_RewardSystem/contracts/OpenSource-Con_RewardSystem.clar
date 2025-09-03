@@ -180,7 +180,6 @@
     (ok true)
   )
 )
-
 ;; Reject contribution (only project maintainer)
 (define-public (reject-contribution (contribution-id uint))
   (let ((contribution (unwrap! (map-get? contributions { contribution-id: contribution-id }) ERR_CONTRIBUTION_NOT_FOUND))
