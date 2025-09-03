@@ -244,7 +244,6 @@
     )
   )
 )
-
 ;; Update user activity sequence
 (define-private (update-user-activity (user principal) (sequence uint))
   (let ((current-stats (default-to 
